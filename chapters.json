@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Model uncertain outcomes",
+    "file": "chapters/01-probability-models.md",
+    "part": "Probability and variables"
+  },
+  {
+    "title": "2. Turn outcomes into discrete quantities",
+    "file": "chapters/02-discrete-variables.md",
+    "part": "Probability and variables"
+  },
+  {
+    "title": "3. Probability on a continuum",
+    "file": "chapters/03-continuous-variables.md",
+    "part": "Probability and variables"
+  },
+  {
+    "title": "4. Combining uncertain quantities and predicting them",
+    "file": "chapters/04-combining-variables.md",
+    "part": "Probability and variables"
+  },
+  {
+    "title": "5. Modeling streams of arrivals",
+    "file": "chapters/05-arrival-processes.md",
+    "part": "Processes"
+  },
+  {
+    "title": "6. Predicting a system from its current state",
+    "file": "chapters/06-markov-models.md",
+    "part": "Processes"
+  },
+  {
+    "title": "7. When averages stabilize and how they fluctuate",
+    "file": "chapters/07-limit-theorems.md",
+    "part": "Limits"
+  }
+]

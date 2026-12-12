@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" role="img" aria-labelledby="ttl desc">
+<title id="ttl">Exact count of three independent checks</title><desc id="desc">Bars for success counts zero through three have heights 2, 9, 10, and 3 respectively, out of total weight 24. The last two bars sum to 13.</desc>
+<rect width="540" height="280" rx="14" fill="#f2f7fb"/>
+<path d="M60 29V225H509 M60 151H495 M60 77H495" fill="none" stroke="#b8cad9"/>
+<path d="M60 29V225H509" fill="none" stroke="#26435a" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" font-size="15" text-anchor="middle" fill="#19344d">
+<text x="44" y="82">10</text><text x="45" y="155">5</text>
+<rect x="103" y="195.4" width="62" height="29.6" fill="#326698"/><text x="134" y="184">2</text>
+<rect x="205" y="91.8" width="62" height="133.2" fill="#326698"/><text x="236" y="81">9</text>
+<rect x="307" y="77" width="62" height="148" fill="#187660"/><text x="338" y="66">10</text>
+<rect x="409" y="180.6" width="62" height="44.4" fill="#187660"/><text x="440" y="170">3</text>
+<text x="134" y="246">0</text><text x="236" y="246">1</text><text x="338" y="246">2</text><text x="440" y="246">3</text>
+<text x="285" y="267">Number of successes</text>
+</g></svg>
